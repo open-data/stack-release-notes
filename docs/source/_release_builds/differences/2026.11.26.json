@@ -1,0 +1,22 @@
+{
+    "ckan": {
+        "ckanext-canada": {
+            "uri": "https://github.com/open-data/ckanext-canada",
+            "prev": "22942903b807dd458878e3f91a96472d7975f0b9",
+            "head": "0b31578b272348c8b6377444c0b5efaf4360c33d"
+        }
+    },
+    "django": {
+        "oc_search": {
+            "uri": "https://github.com/open-data/oc_search",
+            "prev": "1d002e06178326f596bb40bfd2636b462b364e3a",
+            "head": "dde397ff744f8d35da666c7e4770caa1643e43a9"
+        },
+        "oc_searches": {
+            "uri": "https://github.com/open-data/oc_searches",
+            "prev": "404114f1fcc56070657483473affbb2007d4bce2",
+            "head": "86a9f1d24d274b2eb31dabec44f93c087b61e307"
+        }
+    },
+    "drupal": {}
+}

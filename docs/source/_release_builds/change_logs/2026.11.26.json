@@ -1,0 +1,65 @@
+{
+    "ckan": {
+        "ckanext-canada": {
+            "Releases": [
+                {
+                    "canada_only": false,
+                    "backport": false,
+                    "change_log": "Released new Service Inventory reference data (#1731)\n",
+                    "hash": "015dc479b0eeeaecb3c1cbfb5345485c17c7418c"
+                },
+                {
+                    "canada_only": false,
+                    "backport": false,
+                    "change_log": "Released new Service Inventory reference data (#1735)\n",
+                    "hash": "9bd62c984e158079145c214f4397f75e743c0708"
+                }
+            ],
+            "Bugfixes": [
+                {
+                    "canada_only": false,
+                    "backport": false,
+                    "change_log": "Fixed an issue with Decimal numbers not rendering in the Recombinant DataTables.\n",
+                    "hash": "8ed43b7ff3298a0e800a8d29e10b965ba6e73a31"
+                }
+            ],
+            "Features": [
+                {
+                    "canada_only": false,
+                    "backport": false,
+                    "change_log": "Added `-vv` (semantic verbosity and diff outputs) and `-vvv` (same as `-vv` but with `time.perf_counter` stats) support to the PortalSync command stack. Both verbosity levels output to the log stream.\n",
+                    "hash": "9f54a84d906272c7e89bd2ecf8842bea70d9b0de"
+                }
+            ]
+        }
+    },
+    "django": {
+        "oc_search": {
+            "Changes": [
+                {
+                    "canada_only": false,
+                    "backport": false,
+                    "change_log": "Upgrade the following dependencies:\r\n\r\n  - Django core framework to `django==5.2.17`\r\n  - Natural Language Toolkit `nltk==3.10.4`\r\n  - Python Bleach library `bleach==6.4.0`\r\n\r\nRemove unused and unmaintained dependencies:\r\n\r\n  - `django-redis-sessions`\r\n  - `django-qurl-templatetag` (replaced with Django's built-in `{% querystring %}` tag)\r\n\r\nSafely include `main_content_body_top_snippet` in `base-cdts.html` to prevent `TemplateDoesNotExist` errors when the snippet is omitted from view context.\r\n",
+                    "hash": "8bde384c3f4420b7c8ac47f6cb5f874825b1d558"
+                }
+            ]
+        },
+        "oc_searches": {
+            "Changes": [
+                {
+                    "canada_only": false,
+                    "backport": false,
+                    "change_log": "Sync database codes from production.\n",
+                    "hash": "22699d62f8365bc93b87f0d7bbc85e251db6ad7c"
+                },
+                {
+                    "canada_only": false,
+                    "backport": false,
+                    "change_log": "Repalce `{% qurl request.get_full_path ... %}` template tags to Django 5.2's built-in `{% querystring %}` tag and removed `{% load qurl %}` for the following searches:\r\n\r\n- atimap\r\n- cafcip\r\n- datastrategy\r\n- nap5\r\n- nap6\r\n\r\nAlso fixed double-slash (`//record/`) URL concatenation on the `nap6` search.\r\n",
+                    "hash": "06d13e51cfa1be48b30fc7b15f906c3cc924376f"
+                }
+            ]
+        }
+    },
+    "drupal": {}
+}
