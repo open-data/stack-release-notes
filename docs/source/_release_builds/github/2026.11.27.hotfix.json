@@ -1,0 +1,557 @@
+{
+    "ckan": {
+        "ckanext-canada": {
+            "url": "https://api.github.com/repos/open-data/ckanext-canada/compare/0b31578b272348c8b6377444c0b5efaf4360c33d...56bf439c6cd7a804f0a7030fa820cc5400ea482a",
+            "html_url": "https://github.com/open-data/ckanext-canada/compare/0b31578b272348c8b6377444c0b5efaf4360c33d...56bf439c6cd7a804f0a7030fa820cc5400ea482a",
+            "permalink_url": "https://github.com/open-data/ckanext-canada/compare/open-data:0b31578...open-data:56bf439",
+            "diff_url": "https://github.com/open-data/ckanext-canada/compare/0b31578b272348c8b6377444c0b5efaf4360c33d...56bf439c6cd7a804f0a7030fa820cc5400ea482a.diff",
+            "patch_url": "https://github.com/open-data/ckanext-canada/compare/0b31578b272348c8b6377444c0b5efaf4360c33d...56bf439c6cd7a804f0a7030fa820cc5400ea482a.patch",
+            "base_commit": {
+                "sha": "0b31578b272348c8b6377444c0b5efaf4360c33d",
+                "node_id": "C_kwDOAGzkrtoAKDBiMzE1NzhiMjcyMzQ4YzhiNjM3NzQ0NGMwYjVlZmFmNDM2MGMzM2Q",
+                "commit": {
+                    "author": {
+                        "name": "Jesse Vickery",
+                        "email": "97247789+JVickery-TBS@users.noreply.github.com",
+                        "date": "2026-11-27T00:28:21Z"
+                    },
+                    "committer": {
+                        "name": "GitHub",
+                        "email": "noreply@github.com",
+                        "date": "2026-11-27T00:28:21Z"
+                    },
+                    "message": "Merge pull request #1738 from open-data/release\n\nRelease v.2026.11.26",
+                    "tree": {
+                        "sha": "5f798de6892b2d8bb17ac5ebd5e6cdc724c3e4fd",
+                        "url": "https://api.github.com/repos/open-data/ckanext-canada/git/trees/5f798de6892b2d8bb17ac5ebd5e6cdc724c3e4fd"
+                    },
+                    "url": "https://api.github.com/repos/open-data/ckanext-canada/git/commits/0b31578b272348c8b6377444c0b5efaf4360c33d",
+                    "comment_count": 0,
+                    "verification": {
+                        "verified": true,
+                        "reason": "valid",
+                        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCM6lCRC1aQ7uu5UhlAAAwRUQADYMq7x0B/9bBlsYv+skiQLf\nL3TQMOFf7209+GVl1zdI/vKTwRNqQ2C1JJBYiNbRjmVEHJ0Z7jpdUQNA7ntVMSU9\nhs7JXp++GEuKq3hN3sTgRpKVq8FK+ZR6l0yLu6OhRoP2NQVJMoNSuWV/+OmIYzli\ngrlehUpchSjNI+sQMRpvsAja5QsHUW0ya+uJWIADFdcJ528IpAorKXDoxUrY3lnz\nTSUnsvbHpCfWkYHGu2RoZripoxTDEftu+My1WXZzwb6dXD9oeOh/h/XPIaCmY82g\nkXtFXVKG8ccPh99ulJAWKm4l1DENT6UqaLVTwRKYVlDUnnOkZ+7JA3cUVCuHZmYu\ns01JpshjmWhx3+swXEauHyxZOMlZ6OKjIwpN38CytTgh7ipavxKH+G5XW/AKZZEV\n+FU5OaPghcBfP1+73h151s1Pg9UtuEJp0m2VtFRRC44fpQLy8/BdL8UCDoB3XSaR\nn6sCg4lH5YOwTvqy/5wQK00/g2WfNhGUp/NHeNHCP9kDo6XXw+gbUGQWPzhoKwwT\nTJ0vE0hgA/wLF3wktpXDjX3HS299OMBSah+Ib237orgcBpuDAHuOSmoMpW0ebqNz\nYVcM5DyMsILO30wmktQpwDJrFRRevfme22hcTnPs7guxVCW49Gm+ITHzjnflN80b\ncftJbL4CW/PsgjhQVdOM\n=Fc7O\n-----END PGP SIGNATURE-----\n",
+                        "payload": "tree 5f798de6892b2d8bb17ac5ebd5e6cdc724c3e4fd\nparent 569a4a943920763c354821c762303258a498a462\nparent ee3a6b4d1367be98967cc41d518d2e21d3afb50c\nauthor Jesse Vickery <97247789+JVickery-TBS@users.noreply.github.com> 1795739301 -0500\ncommitter GitHub <noreply@github.com> 1795739301 -0500\n\nMerge pull request #1738 from open-data/release\n\nRelease v.2026.11.26",
+                        "verified_at": "2026-11-27T00:28:22Z"
+                    }
+                },
+                "url": "https://api.github.com/repos/open-data/ckanext-canada/commits/0b31578b272348c8b6377444c0b5efaf4360c33d",
+                "html_url": "https://github.com/open-data/ckanext-canada/commit/0b31578b272348c8b6377444c0b5efaf4360c33d",
+                "comments_url": "https://api.github.com/repos/open-data/ckanext-canada/commits/0b31578b272348c8b6377444c0b5efaf4360c33d/comments",
+                "author": {
+                    "login": "JVickery-TBS",
+                    "id": 97247789,
+                    "node_id": "U_kgDOBcviLQ",
+                    "avatar_url": "https://avatars.githubusercontent.com/u/97247789?v=4",
+                    "gravatar_id": "",
+                    "url": "https://api.github.com/users/JVickery-TBS",
+                    "html_url": "https://github.com/JVickery-TBS",
+                    "followers_url": "https://api.github.com/users/JVickery-TBS/followers",
+                    "following_url": "https://api.github.com/users/JVickery-TBS/following{/other_user}",
+                    "gists_url": "https://api.github.com/users/JVickery-TBS/gists{/gist_id}",
+                    "starred_url": "https://api.github.com/users/JVickery-TBS/starred{/owner}{/repo}",
+                    "subscriptions_url": "https://api.github.com/users/JVickery-TBS/subscriptions",
+                    "organizations_url": "https://api.github.com/users/JVickery-TBS/orgs",
+                    "repos_url": "https://api.github.com/users/JVickery-TBS/repos",
+                    "events_url": "https://api.github.com/users/JVickery-TBS/events{/privacy}",
+                    "received_events_url": "https://api.github.com/users/JVickery-TBS/received_events",
+                    "type": "User",
+                    "user_view_type": "public",
+                    "site_admin": false
+                },
+                "committer": {
+                    "login": "web-flow",
+                    "id": 19864447,
+                    "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+                    "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+                    "gravatar_id": "",
+                    "url": "https://api.github.com/users/web-flow",
+                    "html_url": "https://github.com/web-flow",
+                    "followers_url": "https://api.github.com/users/web-flow/followers",
+                    "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+                    "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+                    "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+                    "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+                    "organizations_url": "https://api.github.com/users/web-flow/orgs",
+                    "repos_url": "https://api.github.com/users/web-flow/repos",
+                    "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+                    "received_events_url": "https://api.github.com/users/web-flow/received_events",
+                    "type": "User",
+                    "user_view_type": "public",
+                    "site_admin": false
+                },
+                "parents": [
+                    {
+                        "sha": "569a4a943920763c354821c762303258a498a462",
+                        "url": "https://api.github.com/repos/open-data/ckanext-canada/commits/569a4a943920763c354821c762303258a498a462",
+                        "html_url": "https://github.com/open-data/ckanext-canada/commit/569a4a943920763c354821c762303258a498a462"
+                    },
+                    {
+                        "sha": "ee3a6b4d1367be98967cc41d518d2e21d3afb50c",
+                        "url": "https://api.github.com/repos/open-data/ckanext-canada/commits/ee3a6b4d1367be98967cc41d518d2e21d3afb50c",
+                        "html_url": "https://github.com/open-data/ckanext-canada/commit/ee3a6b4d1367be98967cc41d518d2e21d3afb50c"
+                    }
+                ]
+            },
+            "merge_base_commit": {
+                "sha": "0b31578b272348c8b6377444c0b5efaf4360c33d",
+                "node_id": "C_kwDOAGzkrtoAKDBiMzE1NzhiMjcyMzQ4YzhiNjM3NzQ0NGMwYjVlZmFmNDM2MGMzM2Q",
+                "commit": {
+                    "author": {
+                        "name": "Jesse Vickery",
+                        "email": "97247789+JVickery-TBS@users.noreply.github.com",
+                        "date": "2026-11-27T00:28:21Z"
+                    },
+                    "committer": {
+                        "name": "GitHub",
+                        "email": "noreply@github.com",
+                        "date": "2026-11-27T00:28:21Z"
+                    },
+                    "message": "Merge pull request #1738 from open-data/release\n\nRelease v.2026.11.26",
+                    "tree": {
+                        "sha": "5f798de6892b2d8bb17ac5ebd5e6cdc724c3e4fd",
+                        "url": "https://api.github.com/repos/open-data/ckanext-canada/git/trees/5f798de6892b2d8bb17ac5ebd5e6cdc724c3e4fd"
+                    },
+                    "url": "https://api.github.com/repos/open-data/ckanext-canada/git/commits/0b31578b272348c8b6377444c0b5efaf4360c33d",
+                    "comment_count": 0,
+                    "verification": {
+                        "verified": true,
+                        "reason": "valid",
+                        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCM6lCRC1aQ7uu5UhlAAAwRUQADYMq7x0B/9bBlsYv+skiQLf\nL3TQMOFf7209+GVl1zdI/vKTwRNqQ2C1JJBYiNbRjmVEHJ0Z7jpdUQNA7ntVMSU9\nhs7JXp++GEuKq3hN3sTgRpKVq8FK+ZR6l0yLu6OhRoP2NQVJMoNSuWV/+OmIYzli\ngrlehUpchSjNI+sQMRpvsAja5QsHUW0ya+uJWIADFdcJ528IpAorKXDoxUrY3lnz\nTSUnsvbHpCfWkYHGu2RoZripoxTDEftu+My1WXZzwb6dXD9oeOh/h/XPIaCmY82g\nkXtFXVKG8ccPh99ulJAWKm4l1DENT6UqaLVTwRKYVlDUnnOkZ+7JA3cUVCuHZmYu\ns01JpshjmWhx3+swXEauHyxZOMlZ6OKjIwpN38CytTgh7ipavxKH+G5XW/AKZZEV\n+FU5OaPghcBfP1+73h151s1Pg9UtuEJp0m2VtFRRC44fpQLy8/BdL8UCDoB3XSaR\nn6sCg4lH5YOwTvqy/5wQK00/g2WfNhGUp/NHeNHCP9kDo6XXw+gbUGQWPzhoKwwT\nTJ0vE0hgA/wLF3wktpXDjX3HS299OMBSah+Ib237orgcBpuDAHuOSmoMpW0ebqNz\nYVcM5DyMsILO30wmktQpwDJrFRRevfme22hcTnPs7guxVCW49Gm+ITHzjnflN80b\ncftJbL4CW/PsgjhQVdOM\n=Fc7O\n-----END PGP SIGNATURE-----\n",
+                        "payload": "tree 5f798de6892b2d8bb17ac5ebd5e6cdc724c3e4fd\nparent 569a4a943920763c354821c762303258a498a462\nparent ee3a6b4d1367be98967cc41d518d2e21d3afb50c\nauthor Jesse Vickery <97247789+JVickery-TBS@users.noreply.github.com> 1795739301 -0500\ncommitter GitHub <noreply@github.com> 1795739301 -0500\n\nMerge pull request #1738 from open-data/release\n\nRelease v.2026.11.26",
+                        "verified_at": "2026-11-27T00:28:22Z"
+                    }
+                },
+                "url": "https://api.github.com/repos/open-data/ckanext-canada/commits/0b31578b272348c8b6377444c0b5efaf4360c33d",
+                "html_url": "https://github.com/open-data/ckanext-canada/commit/0b31578b272348c8b6377444c0b5efaf4360c33d",
+                "comments_url": "https://api.github.com/repos/open-data/ckanext-canada/commits/0b31578b272348c8b6377444c0b5efaf4360c33d/comments",
+                "author": {
+                    "login": "JVickery-TBS",
+                    "id": 97247789,
+                    "node_id": "U_kgDOBcviLQ",
+                    "avatar_url": "https://avatars.githubusercontent.com/u/97247789?v=4",
+                    "gravatar_id": "",
+                    "url": "https://api.github.com/users/JVickery-TBS",
+                    "html_url": "https://github.com/JVickery-TBS",
+                    "followers_url": "https://api.github.com/users/JVickery-TBS/followers",
+                    "following_url": "https://api.github.com/users/JVickery-TBS/following{/other_user}",
+                    "gists_url": "https://api.github.com/users/JVickery-TBS/gists{/gist_id}",
+                    "starred_url": "https://api.github.com/users/JVickery-TBS/starred{/owner}{/repo}",
+                    "subscriptions_url": "https://api.github.com/users/JVickery-TBS/subscriptions",
+                    "organizations_url": "https://api.github.com/users/JVickery-TBS/orgs",
+                    "repos_url": "https://api.github.com/users/JVickery-TBS/repos",
+                    "events_url": "https://api.github.com/users/JVickery-TBS/events{/privacy}",
+                    "received_events_url": "https://api.github.com/users/JVickery-TBS/received_events",
+                    "type": "User",
+                    "user_view_type": "public",
+                    "site_admin": false
+                },
+                "committer": {
+                    "login": "web-flow",
+                    "id": 19864447,
+                    "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+                    "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+                    "gravatar_id": "",
+                    "url": "https://api.github.com/users/web-flow",
+                    "html_url": "https://github.com/web-flow",
+                    "followers_url": "https://api.github.com/users/web-flow/followers",
+                    "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+                    "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+                    "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+                    "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+                    "organizations_url": "https://api.github.com/users/web-flow/orgs",
+                    "repos_url": "https://api.github.com/users/web-flow/repos",
+                    "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+                    "received_events_url": "https://api.github.com/users/web-flow/received_events",
+                    "type": "User",
+                    "user_view_type": "public",
+                    "site_admin": false
+                },
+                "parents": [
+                    {
+                        "sha": "569a4a943920763c354821c762303258a498a462",
+                        "url": "https://api.github.com/repos/open-data/ckanext-canada/commits/569a4a943920763c354821c762303258a498a462",
+                        "html_url": "https://github.com/open-data/ckanext-canada/commit/569a4a943920763c354821c762303258a498a462"
+                    },
+                    {
+                        "sha": "ee3a6b4d1367be98967cc41d518d2e21d3afb50c",
+                        "url": "https://api.github.com/repos/open-data/ckanext-canada/commits/ee3a6b4d1367be98967cc41d518d2e21d3afb50c",
+                        "html_url": "https://github.com/open-data/ckanext-canada/commit/ee3a6b4d1367be98967cc41d518d2e21d3afb50c"
+                    }
+                ]
+            },
+            "status": "ahead",
+            "ahead_by": 4,
+            "behind_by": 0,
+            "total_commits": 4,
+            "commits": [
+                {
+                    "sha": "0cd4d282685c06214f6941e7941de027c460cf5a",
+                    "node_id": "C_kwDOAGzkrtoAKDBjZDRkMjgyNjg1YzA2MjE0ZjY5NDFlNzk0MWRlMDI3YzQ2MGNmNWE",
+                    "commit": {
+                        "author": {
+                            "name": "Jesse Vickery",
+                            "email": "jesse.vickery@tbs-sct.gc.ca",
+                            "date": "2026-11-27T16:51:07Z"
+                        },
+                        "committer": {
+                            "name": "Jesse Vickery",
+                            "email": "jesse.vickery@tbs-sct.gc.ca",
+                            "date": "2026-11-27T16:51:07Z"
+                        },
+                        "message": "fix(cli): trim res fields;\n\n- XLoader fields breaking everything.",
+                        "tree": {
+                            "sha": "5bc93ce9086cf7bfdd2be1d41735adf2622ee209",
+                            "url": "https://api.github.com/repos/open-data/ckanext-canada/git/trees/5bc93ce9086cf7bfdd2be1d41735adf2622ee209"
+                        },
+                        "url": "https://api.github.com/repos/open-data/ckanext-canada/git/commits/0cd4d282685c06214f6941e7941de027c460cf5a",
+                        "comment_count": 0,
+                        "verification": {
+                            "verified": false,
+                            "reason": "unsigned",
+                            "signature": null,
+                            "payload": null,
+                            "verified_at": null
+                        }
+                    },
+                    "url": "https://api.github.com/repos/open-data/ckanext-canada/commits/0cd4d282685c06214f6941e7941de027c460cf5a",
+                    "html_url": "https://github.com/open-data/ckanext-canada/commit/0cd4d282685c06214f6941e7941de027c460cf5a",
+                    "comments_url": "https://api.github.com/repos/open-data/ckanext-canada/commits/0cd4d282685c06214f6941e7941de027c460cf5a/comments",
+                    "author": {
+                        "login": "JVickery-TBS",
+                        "id": 97247789,
+                        "node_id": "U_kgDOBcviLQ",
+                        "avatar_url": "https://avatars.githubusercontent.com/u/97247789?v=4",
+                        "gravatar_id": "",
+                        "url": "https://api.github.com/users/JVickery-TBS",
+                        "html_url": "https://github.com/JVickery-TBS",
+                        "followers_url": "https://api.github.com/users/JVickery-TBS/followers",
+                        "following_url": "https://api.github.com/users/JVickery-TBS/following{/other_user}",
+                        "gists_url": "https://api.github.com/users/JVickery-TBS/gists{/gist_id}",
+                        "starred_url": "https://api.github.com/users/JVickery-TBS/starred{/owner}{/repo}",
+                        "subscriptions_url": "https://api.github.com/users/JVickery-TBS/subscriptions",
+                        "organizations_url": "https://api.github.com/users/JVickery-TBS/orgs",
+                        "repos_url": "https://api.github.com/users/JVickery-TBS/repos",
+                        "events_url": "https://api.github.com/users/JVickery-TBS/events{/privacy}",
+                        "received_events_url": "https://api.github.com/users/JVickery-TBS/received_events",
+                        "type": "User",
+                        "user_view_type": "public",
+                        "site_admin": false
+                    },
+                    "committer": {
+                        "login": "JVickery-TBS",
+                        "id": 97247789,
+                        "node_id": "U_kgDOBcviLQ",
+                        "avatar_url": "https://avatars.githubusercontent.com/u/97247789?v=4",
+                        "gravatar_id": "",
+                        "url": "https://api.github.com/users/JVickery-TBS",
+                        "html_url": "https://github.com/JVickery-TBS",
+                        "followers_url": "https://api.github.com/users/JVickery-TBS/followers",
+                        "following_url": "https://api.github.com/users/JVickery-TBS/following{/other_user}",
+                        "gists_url": "https://api.github.com/users/JVickery-TBS/gists{/gist_id}",
+                        "starred_url": "https://api.github.com/users/JVickery-TBS/starred{/owner}{/repo}",
+                        "subscriptions_url": "https://api.github.com/users/JVickery-TBS/subscriptions",
+                        "organizations_url": "https://api.github.com/users/JVickery-TBS/orgs",
+                        "repos_url": "https://api.github.com/users/JVickery-TBS/repos",
+                        "events_url": "https://api.github.com/users/JVickery-TBS/events{/privacy}",
+                        "received_events_url": "https://api.github.com/users/JVickery-TBS/received_events",
+                        "type": "User",
+                        "user_view_type": "public",
+                        "site_admin": false
+                    },
+                    "parents": [
+                        {
+                            "sha": "0b31578b272348c8b6377444c0b5efaf4360c33d",
+                            "url": "https://api.github.com/repos/open-data/ckanext-canada/commits/0b31578b272348c8b6377444c0b5efaf4360c33d",
+                            "html_url": "https://github.com/open-data/ckanext-canada/commit/0b31578b272348c8b6377444c0b5efaf4360c33d"
+                        }
+                    ]
+                },
+                {
+                    "sha": "16afdfa1cadd1e7953a5acdc5f8e23f36185e638",
+                    "node_id": "C_kwDOAGzkrtoAKDE2YWZkZmExY2FkZDFlNzk1M2E1YWNkYzVmOGUyM2YzNjE4NWU2Mzg",
+                    "commit": {
+                        "author": {
+                            "name": "Jesse Vickery",
+                            "email": "jesse.vickery@tbs-sct.gc.ca",
+                            "date": "2026-11-27T16:58:09Z"
+                        },
+                        "committer": {
+                            "name": "Jesse Vickery",
+                            "email": "jesse.vickery@tbs-sct.gc.ca",
+                            "date": "2026-11-27T16:58:09Z"
+                        },
+                        "message": "feat(misc): changelog;\n\n- Added change log file.",
+                        "tree": {
+                            "sha": "002e1ba3f5567d3ce99ede0e57fc78f72f0d2be0",
+                            "url": "https://api.github.com/repos/open-data/ckanext-canada/git/trees/002e1ba3f5567d3ce99ede0e57fc78f72f0d2be0"
+                        },
+                        "url": "https://api.github.com/repos/open-data/ckanext-canada/git/commits/16afdfa1cadd1e7953a5acdc5f8e23f36185e638",
+                        "comment_count": 0,
+                        "verification": {
+                            "verified": false,
+                            "reason": "unsigned",
+                            "signature": null,
+                            "payload": null,
+                            "verified_at": null
+                        }
+                    },
+                    "url": "https://api.github.com/repos/open-data/ckanext-canada/commits/16afdfa1cadd1e7953a5acdc5f8e23f36185e638",
+                    "html_url": "https://github.com/open-data/ckanext-canada/commit/16afdfa1cadd1e7953a5acdc5f8e23f36185e638",
+                    "comments_url": "https://api.github.com/repos/open-data/ckanext-canada/commits/16afdfa1cadd1e7953a5acdc5f8e23f36185e638/comments",
+                    "author": {
+                        "login": "JVickery-TBS",
+                        "id": 97247789,
+                        "node_id": "U_kgDOBcviLQ",
+                        "avatar_url": "https://avatars.githubusercontent.com/u/97247789?v=4",
+                        "gravatar_id": "",
+                        "url": "https://api.github.com/users/JVickery-TBS",
+                        "html_url": "https://github.com/JVickery-TBS",
+                        "followers_url": "https://api.github.com/users/JVickery-TBS/followers",
+                        "following_url": "https://api.github.com/users/JVickery-TBS/following{/other_user}",
+                        "gists_url": "https://api.github.com/users/JVickery-TBS/gists{/gist_id}",
+                        "starred_url": "https://api.github.com/users/JVickery-TBS/starred{/owner}{/repo}",
+                        "subscriptions_url": "https://api.github.com/users/JVickery-TBS/subscriptions",
+                        "organizations_url": "https://api.github.com/users/JVickery-TBS/orgs",
+                        "repos_url": "https://api.github.com/users/JVickery-TBS/repos",
+                        "events_url": "https://api.github.com/users/JVickery-TBS/events{/privacy}",
+                        "received_events_url": "https://api.github.com/users/JVickery-TBS/received_events",
+                        "type": "User",
+                        "user_view_type": "public",
+                        "site_admin": false
+                    },
+                    "committer": {
+                        "login": "JVickery-TBS",
+                        "id": 97247789,
+                        "node_id": "U_kgDOBcviLQ",
+                        "avatar_url": "https://avatars.githubusercontent.com/u/97247789?v=4",
+                        "gravatar_id": "",
+                        "url": "https://api.github.com/users/JVickery-TBS",
+                        "html_url": "https://github.com/JVickery-TBS",
+                        "followers_url": "https://api.github.com/users/JVickery-TBS/followers",
+                        "following_url": "https://api.github.com/users/JVickery-TBS/following{/other_user}",
+                        "gists_url": "https://api.github.com/users/JVickery-TBS/gists{/gist_id}",
+                        "starred_url": "https://api.github.com/users/JVickery-TBS/starred{/owner}{/repo}",
+                        "subscriptions_url": "https://api.github.com/users/JVickery-TBS/subscriptions",
+                        "organizations_url": "https://api.github.com/users/JVickery-TBS/orgs",
+                        "repos_url": "https://api.github.com/users/JVickery-TBS/repos",
+                        "events_url": "https://api.github.com/users/JVickery-TBS/events{/privacy}",
+                        "received_events_url": "https://api.github.com/users/JVickery-TBS/received_events",
+                        "type": "User",
+                        "user_view_type": "public",
+                        "site_admin": false
+                    },
+                    "parents": [
+                        {
+                            "sha": "0cd4d282685c06214f6941e7941de027c460cf5a",
+                            "url": "https://api.github.com/repos/open-data/ckanext-canada/commits/0cd4d282685c06214f6941e7941de027c460cf5a",
+                            "html_url": "https://github.com/open-data/ckanext-canada/commit/0cd4d282685c06214f6941e7941de027c460cf5a"
+                        }
+                    ]
+                },
+                {
+                    "sha": "0b0e1c7dd2d0a4cd46007318b1dba8ef71bbf979",
+                    "node_id": "C_kwDOAGzkrtoAKDBiMGUxYzdkZDJkMGE0Y2Q0NjAwNzMxOGIxZGJhOGVmNzFiYmY5Nzk",
+                    "commit": {
+                        "author": {
+                            "name": "Jesse Vickery",
+                            "email": "97247789+JVickery-TBS@users.noreply.github.com",
+                            "date": "2026-11-27T16:59:39Z"
+                        },
+                        "committer": {
+                            "name": "GitHub",
+                            "email": "noreply@github.com",
+                            "date": "2026-11-27T16:59:39Z"
+                        },
+                        "message": "Merge pull request #1739 from open-data/fix/portal-sync-xloader-field-trim\n\nHotfix: trim xloader fields from PortalSync",
+                        "tree": {
+                            "sha": "002e1ba3f5567d3ce99ede0e57fc78f72f0d2be0",
+                            "url": "https://api.github.com/repos/open-data/ckanext-canada/git/trees/002e1ba3f5567d3ce99ede0e57fc78f72f0d2be0"
+                        },
+                        "url": "https://api.github.com/repos/open-data/ckanext-canada/git/commits/0b0e1c7dd2d0a4cd46007318b1dba8ef71bbf979",
+                        "comment_count": 0,
+                        "verification": {
+                            "verified": true,
+                            "reason": "valid",
+                            "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCbb7CRC1aQ7uu5UhlAAANoMQADcwhoohqFJBpo0kjlHQhUnL\nPAUwqKUvHIXAm/dqRyYrgoIRtLFgRq5MAPxEUDXIUE6/rSfLJWjBPNGDGkjJvjZf\nCVRYUzr0fpEFdbJ9VK1qMHfuRd7mBYzfWeXytxPTbcrrO1bGkX7bvphLlla0hy2d\n7w7aZ2VsT9gRLigOfs4Fud4qROlFksMQRkFl+k6BtKxEFEVKhNZwzJ2dObERjV9R\nfPsDoQKGNX68r9Bwj3Leo0QuyqajZScMbEBjek60ZOxtr1vB9u7szRF8ekHOYhE9\nBT8OSqtELGog7XozZd2pxfHxTNkH4AESFggclh21KW5EGp7U5ZbvTUe5JoEwmOgq\nhp/pXsCIGU5vQ1jgfz1GzBpuJ3fKkzApr0RMP/LjkFXRpEEef1rqngSQUOpEQ9uP\nSaoGlGI32YwSw0Cb3xCX+oLbqY8AfvSRAw2NwgIfddiuUT3BPkm88LU8SrdkcP1V\nlOKtWMRMMCVvNK/gCGx7XqLFJOgIyoIdpLbGtnl1b5HHQdDOJB+/B4LTsXPRuyoy\nFyxeJ4jag9NWt8q8o/6F16udQS/Iz8pNDV+B5beyXeuzxobhx/zLNvSBPBHNcOs+\nc+ewt6ZCXyXATj7KCvHjKAgotxjN9I6C47E7DWo3XTUTxQ9gx32XH2Vho/kcv0YT\nMDX9K2dAkayNvLGtEl85\n=c4lk\n-----END PGP SIGNATURE-----\n",
+                            "payload": "tree 002e1ba3f5567d3ce99ede0e57fc78f72f0d2be0\nparent ee3a6b4d1367be98967cc41d518d2e21d3afb50c\nparent 16afdfa1cadd1e7953a5acdc5f8e23f36185e638\nauthor Jesse Vickery <97247789+JVickery-TBS@users.noreply.github.com> 1795798779 -0500\ncommitter GitHub <noreply@github.com> 1795798779 -0500\n\nMerge pull request #1739 from open-data/fix/portal-sync-xloader-field-trim\n\nHotfix: trim xloader fields from PortalSync",
+                            "verified_at": "2026-11-27T16:59:39Z"
+                        }
+                    },
+                    "url": "https://api.github.com/repos/open-data/ckanext-canada/commits/0b0e1c7dd2d0a4cd46007318b1dba8ef71bbf979",
+                    "html_url": "https://github.com/open-data/ckanext-canada/commit/0b0e1c7dd2d0a4cd46007318b1dba8ef71bbf979",
+                    "comments_url": "https://api.github.com/repos/open-data/ckanext-canada/commits/0b0e1c7dd2d0a4cd46007318b1dba8ef71bbf979/comments",
+                    "author": {
+                        "login": "JVickery-TBS",
+                        "id": 97247789,
+                        "node_id": "U_kgDOBcviLQ",
+                        "avatar_url": "https://avatars.githubusercontent.com/u/97247789?v=4",
+                        "gravatar_id": "",
+                        "url": "https://api.github.com/users/JVickery-TBS",
+                        "html_url": "https://github.com/JVickery-TBS",
+                        "followers_url": "https://api.github.com/users/JVickery-TBS/followers",
+                        "following_url": "https://api.github.com/users/JVickery-TBS/following{/other_user}",
+                        "gists_url": "https://api.github.com/users/JVickery-TBS/gists{/gist_id}",
+                        "starred_url": "https://api.github.com/users/JVickery-TBS/starred{/owner}{/repo}",
+                        "subscriptions_url": "https://api.github.com/users/JVickery-TBS/subscriptions",
+                        "organizations_url": "https://api.github.com/users/JVickery-TBS/orgs",
+                        "repos_url": "https://api.github.com/users/JVickery-TBS/repos",
+                        "events_url": "https://api.github.com/users/JVickery-TBS/events{/privacy}",
+                        "received_events_url": "https://api.github.com/users/JVickery-TBS/received_events",
+                        "type": "User",
+                        "user_view_type": "public",
+                        "site_admin": false
+                    },
+                    "committer": {
+                        "login": "web-flow",
+                        "id": 19864447,
+                        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+                        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+                        "gravatar_id": "",
+                        "url": "https://api.github.com/users/web-flow",
+                        "html_url": "https://github.com/web-flow",
+                        "followers_url": "https://api.github.com/users/web-flow/followers",
+                        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+                        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+                        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+                        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+                        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+                        "repos_url": "https://api.github.com/users/web-flow/repos",
+                        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+                        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+                        "type": "User",
+                        "user_view_type": "public",
+                        "site_admin": false
+                    },
+                    "parents": [
+                        {
+                            "sha": "ee3a6b4d1367be98967cc41d518d2e21d3afb50c",
+                            "url": "https://api.github.com/repos/open-data/ckanext-canada/commits/ee3a6b4d1367be98967cc41d518d2e21d3afb50c",
+                            "html_url": "https://github.com/open-data/ckanext-canada/commit/ee3a6b4d1367be98967cc41d518d2e21d3afb50c"
+                        },
+                        {
+                            "sha": "16afdfa1cadd1e7953a5acdc5f8e23f36185e638",
+                            "url": "https://api.github.com/repos/open-data/ckanext-canada/commits/16afdfa1cadd1e7953a5acdc5f8e23f36185e638",
+                            "html_url": "https://github.com/open-data/ckanext-canada/commit/16afdfa1cadd1e7953a5acdc5f8e23f36185e638"
+                        }
+                    ]
+                },
+                {
+                    "sha": "56bf439c6cd7a804f0a7030fa820cc5400ea482a",
+                    "node_id": "C_kwDOAGzkrtoAKDU2YmY0MzljNmNkN2E4MDRmMGE3MDMwZmE4MjBjYzU0MDBlYTQ4MmE",
+                    "commit": {
+                        "author": {
+                            "name": "Jesse Vickery",
+                            "email": "97247789+JVickery-TBS@users.noreply.github.com",
+                            "date": "2026-11-27T17:01:35Z"
+                        },
+                        "committer": {
+                            "name": "GitHub",
+                            "email": "noreply@github.com",
+                            "date": "2026-11-27T17:01:35Z"
+                        },
+                        "message": "Merge pull request #1740 from open-data/release\n\nRelease v.2026.11.27.hotfix",
+                        "tree": {
+                            "sha": "002e1ba3f5567d3ce99ede0e57fc78f72f0d2be0",
+                            "url": "https://api.github.com/repos/open-data/ckanext-canada/git/trees/002e1ba3f5567d3ce99ede0e57fc78f72f0d2be0"
+                        },
+                        "url": "https://api.github.com/repos/open-data/ckanext-canada/git/commits/56bf439c6cd7a804f0a7030fa820cc5400ea482a",
+                        "comment_count": 0,
+                        "verification": {
+                            "verified": true,
+                            "reason": "valid",
+                            "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCbdvCRC1aQ7uu5UhlAAAgJMQAJHNm799N6VoW1phd2CGobIQ\nqN+xkO2OoJ5CECUDQAXVkBTAicLRoxjAAo0YB1WRefXE/tVh64VLPCPiIBShWdGO\nQbXi48u7Ei9hCcQEmri12mzdCMlEkq6+TopMsJ99sdUh150RAkUrYR9L5FfkP+qI\nZKT95yCTM0eChnU/+FqRYwzdzxq6E5B9D0XWo2oD81AblbMMapBz/RkAjnh5jSQW\nyGbJDTjUqjC0UzGYOiuPKiml6KWFJtjB1b7Z1SbUFXmtd5nkdVcgPe9e1/cMmm4D\nrhLa2xnDvz0Wg4Txz0xVjSi95YM1OSi5WRH0LgPL/fcYtjfIT9BUGaT+hWf33YT5\n3c5LQQ/+a0XFH34u21dggjNj7xQJivp/YRJRl4icAKzDcdvlj/JNvZBI+qhXEJOr\n4SeY8S2tEMUl9UosVIqvWwcnTcXfWc8wpaCtfTzvTpAbKUNQOk6H2zQhKlupQ/ym\nyFPOrHubIhM/oARUqPttb7gui3zSEr5aGprEx3ofiO66JgTL8TKG3CLnvfkplja+\new4UIaYLHhCbvNnOua75JUDjrdaaDekAuNC4VWkH2PoSr464IejQgH4HdEQkOaS7\ntRtCMmiWQzQI4Z3EQgok3nF/8TduRm44PRvkGaoOqXdbCTNr6pK2+ZxbxHidjGjt\nl4fRgVXk61YWFjO39VG1\n=9MhW\n-----END PGP SIGNATURE-----\n",
+                            "payload": "tree 002e1ba3f5567d3ce99ede0e57fc78f72f0d2be0\nparent 0b31578b272348c8b6377444c0b5efaf4360c33d\nparent 0b0e1c7dd2d0a4cd46007318b1dba8ef71bbf979\nauthor Jesse Vickery <97247789+JVickery-TBS@users.noreply.github.com> 1795798895 -0500\ncommitter GitHub <noreply@github.com> 1795798895 -0500\n\nMerge pull request #1740 from open-data/release\n\nRelease v.2026.11.27.hotfix",
+                            "verified_at": "2026-11-27T17:01:36Z"
+                        }
+                    },
+                    "url": "https://api.github.com/repos/open-data/ckanext-canada/commits/56bf439c6cd7a804f0a7030fa820cc5400ea482a",
+                    "html_url": "https://github.com/open-data/ckanext-canada/commit/56bf439c6cd7a804f0a7030fa820cc5400ea482a",
+                    "comments_url": "https://api.github.com/repos/open-data/ckanext-canada/commits/56bf439c6cd7a804f0a7030fa820cc5400ea482a/comments",
+                    "author": {
+                        "login": "JVickery-TBS",
+                        "id": 97247789,
+                        "node_id": "U_kgDOBcviLQ",
+                        "avatar_url": "https://avatars.githubusercontent.com/u/97247789?v=4",
+                        "gravatar_id": "",
+                        "url": "https://api.github.com/users/JVickery-TBS",
+                        "html_url": "https://github.com/JVickery-TBS",
+                        "followers_url": "https://api.github.com/users/JVickery-TBS/followers",
+                        "following_url": "https://api.github.com/users/JVickery-TBS/following{/other_user}",
+                        "gists_url": "https://api.github.com/users/JVickery-TBS/gists{/gist_id}",
+                        "starred_url": "https://api.github.com/users/JVickery-TBS/starred{/owner}{/repo}",
+                        "subscriptions_url": "https://api.github.com/users/JVickery-TBS/subscriptions",
+                        "organizations_url": "https://api.github.com/users/JVickery-TBS/orgs",
+                        "repos_url": "https://api.github.com/users/JVickery-TBS/repos",
+                        "events_url": "https://api.github.com/users/JVickery-TBS/events{/privacy}",
+                        "received_events_url": "https://api.github.com/users/JVickery-TBS/received_events",
+                        "type": "User",
+                        "user_view_type": "public",
+                        "site_admin": false
+                    },
+                    "committer": {
+                        "login": "web-flow",
+                        "id": 19864447,
+                        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+                        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+                        "gravatar_id": "",
+                        "url": "https://api.github.com/users/web-flow",
+                        "html_url": "https://github.com/web-flow",
+                        "followers_url": "https://api.github.com/users/web-flow/followers",
+                        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+                        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+                        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+                        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+                        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+                        "repos_url": "https://api.github.com/users/web-flow/repos",
+                        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+                        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+                        "type": "User",
+                        "user_view_type": "public",
+                        "site_admin": false
+                    },
+                    "parents": [
+                        {
+                            "sha": "0b31578b272348c8b6377444c0b5efaf4360c33d",
+                            "url": "https://api.github.com/repos/open-data/ckanext-canada/commits/0b31578b272348c8b6377444c0b5efaf4360c33d",
+                            "html_url": "https://github.com/open-data/ckanext-canada/commit/0b31578b272348c8b6377444c0b5efaf4360c33d"
+                        },
+                        {
+                            "sha": "0b0e1c7dd2d0a4cd46007318b1dba8ef71bbf979",
+                            "url": "https://api.github.com/repos/open-data/ckanext-canada/commits/0b0e1c7dd2d0a4cd46007318b1dba8ef71bbf979",
+                            "html_url": "https://github.com/open-data/ckanext-canada/commit/0b0e1c7dd2d0a4cd46007318b1dba8ef71bbf979"
+                        }
+                    ]
+                }
+            ],
+            "files": [
+                {
+                    "sha": "51f4f0ed71e4051848a2419522c776f2ec21b7bf",
+                    "filename": "changes/1739.hotfix",
+                    "status": "added",
+                    "additions": 1,
+                    "deletions": 0,
+                    "changes": 1,
+                    "blob_url": "https://github.com/open-data/ckanext-canada/blob/56bf439c6cd7a804f0a7030fa820cc5400ea482a/changes%2F1739.hotfix",
+                    "raw_url": "https://github.com/open-data/ckanext-canada/raw/56bf439c6cd7a804f0a7030fa820cc5400ea482a/changes%2F1739.hotfix",
+                    "contents_url": "https://api.github.com/repos/open-data/ckanext-canada/contents/changes%2F1739.hotfix?ref=56bf439c6cd7a804f0a7030fa820cc5400ea482a",
+                    "patch": "@@ -0,0 +1 @@\n+Trim XLoader fields `ckan_url` and `original_url` from Resources during PortalSync."
+                },
+                {
+                    "sha": "c9594e4cde0374e66a2420fba1758821e4dfa84e",
+                    "filename": "ckanext/canada/cli.py",
+                    "status": "modified",
+                    "additions": 3,
+                    "deletions": 1,
+                    "changes": 4,
+                    "blob_url": "https://github.com/open-data/ckanext-canada/blob/56bf439c6cd7a804f0a7030fa820cc5400ea482a/ckanext%2Fcanada%2Fcli.py",
+                    "raw_url": "https://github.com/open-data/ckanext-canada/raw/56bf439c6cd7a804f0a7030fa820cc5400ea482a/ckanext%2Fcanada%2Fcli.py",
+                    "contents_url": "https://api.github.com/repos/open-data/ckanext-canada/contents/ckanext%2Fcanada%2Fcli.py?ref=56bf439c6cd7a804f0a7030fa820cc5400ea482a",
+                    "patch": "@@ -85,7 +85,9 @@\n     'webstore_last_updated', 'state',\n     'description', 'tracking_summary', 'mimetype_inner',\n     'mimetype', 'cache_url', 'created', 'webstore_url',\n-    'position', 'metadata_modified']\n+    'position', 'metadata_modified',\n+    # XLoader fields\n+    'ckan_url', 'original_url']\n \n \n class PortalUpdater(object):"
+                }
+            ]
+        }
+    },
+    "django": {},
+    "drupal": {}
+}

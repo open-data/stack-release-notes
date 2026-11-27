@@ -1,0 +1,16 @@
+{
+    "ckan": {
+        "ckanext-canada": {
+            "Bugfixes": [
+                {
+                    "canada_only": false,
+                    "backport": false,
+                    "change_log": "Trim XLoader fields `ckan_url` and `original_url` from Resources during PortalSync.\n",
+                    "hash": "51f4f0ed71e4051848a2419522c776f2ec21b7bf"
+                }
+            ]
+        }
+    },
+    "django": {},
+    "drupal": {}
+}

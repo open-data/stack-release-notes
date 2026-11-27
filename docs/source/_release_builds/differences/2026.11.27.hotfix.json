@@ -1,0 +1,11 @@
+{
+    "ckan": {
+        "ckanext-canada": {
+            "uri": "https://github.com/open-data/ckanext-canada",
+            "prev": "0b31578b272348c8b6377444c0b5efaf4360c33d",
+            "head": "56bf439c6cd7a804f0a7030fa820cc5400ea482a"
+        }
+    },
+    "django": {},
+    "drupal": {}
+}
