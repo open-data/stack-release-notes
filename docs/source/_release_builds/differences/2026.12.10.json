@@ -1,0 +1,32 @@
+{
+    "ckan": {
+        "ckan": {
+            "uri": "https://github.com/open-data/ckan",
+            "prev": "3ec975c04f234bba315490bda484cd555803fdb4",
+            "head": "6953eb9d55f68daa3dcf7d2cd93e86b708422afd"
+        },
+        "ckanext-canada": {
+            "uri": "https://github.com/open-data/ckanext-canada",
+            "prev": "56bf439c6cd7a804f0a7030fa820cc5400ea482a",
+            "head": "75c60a67d4b70771984eb3fa853f7e2509ff1abe"
+        },
+        "ckanext-recombinant": {
+            "uri": "https://github.com/open-data/ckanext-recombinant",
+            "prev": "e6a4c334777bf4ea564a01b1f2578e38d6418a63",
+            "head": "5d25a76fa083ec348c5a4f99b5f50029c4df1276"
+        }
+    },
+    "django": {},
+    "drupal": {
+        "opengov": {
+            "uri": "https://github.com/open-data/opengov",
+            "prev": "b9861f3401212fe5ef971402a095e2ee55aab8df",
+            "head": "03e74fcc383c54fb1f2a351a0025018e3f9245a1"
+        },
+        "og": {
+            "uri": "https://github.com/open-data/og",
+            "prev": "ebd45d4add493c10407ef41bab4917f936b05d46",
+            "head": "bd205be603ebb414e6c3c3b77587f28ea600d962"
+        }
+    }
+}

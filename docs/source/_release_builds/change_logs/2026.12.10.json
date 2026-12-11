@@ -1,0 +1,167 @@
+{
+    "ckan": {
+        "ckan": {
+            "Features": [
+                {
+                    "canada_only": false,
+                    "backport": true,
+                    "change_log": "Backported ckan#9404\n",
+                    "hash": "7762f14adf0c5096ddd168c705f9775b3fb692ff"
+                },
+                {
+                    "canada_only": true,
+                    "backport": false,
+                    "change_log": "Added support for `BEFORE DELETE` triggers to the DataStore.\n",
+                    "hash": "5d2fc93a666bb10e179318524b436727b4211d0d"
+                },
+                {
+                    "canada_only": false,
+                    "backport": false,
+                    "change_log": "new datastore_sequence_create, datastore_sequence_delete, datastore_sequence_next\nactions for sysadmins to generate unique identifiers.\n",
+                    "hash": "7b379e61226cc2c3b1b8b7fc7aca152bf5cb8299"
+                }
+            ],
+            "Bugfixes": [
+                {
+                    "canada_only": false,
+                    "backport": true,
+                    "change_log": "Fix datastore_upsert method=insert (and datastore_create) records_row error value.\nUsed to always report last row regardless of which record contained the error.\n",
+                    "hash": "07e6a3194d91a936134412f87ac325bbf84e289e"
+                },
+                {
+                    "canada_only": false,
+                    "backport": false,
+                    "change_log": "Fix datastore_upsert method=insert (and datastore_create) records_row error value.\nUsed to always report last row regardless of which record contained the error.\n",
+                    "hash": "07e6a3194d91a936134412f87ac325bbf84e289e"
+                }
+            ]
+        },
+        "ckanext-canada": {
+            "Bugfixes": [
+                {
+                    "canada_only": false,
+                    "backport": false,
+                    "change_log": "Fixed an issue with the PortalSync verbosity throwing errors during data dictionary checks.\n",
+                    "hash": "6dfb4ca8b6c45ae93b20baecc2cef785cd72d871"
+                },
+                {
+                    "canada_only": false,
+                    "backport": false,
+                    "change_log": "Fixed a major issue with the `update_record_modified_created_trigger` database function when comparing new records with old records. It now ignores the `_full_text` column.\n",
+                    "hash": "2cc6bdd77f7867c83235f398b91f65da5f6fcc72"
+                }
+            ],
+            "Changes": [
+                {
+                    "canada_only": false,
+                    "backport": false,
+                    "change_log": "Refactored related code from the `ckanext-canada` plugin into the `ckanext-recombinant` plugin.\n",
+                    "hash": "273520b6f9d0d9e2d2627f7ef2c91d2d9369c6a0"
+                }
+            ],
+            "Features": [
+                {
+                    "canada_only": false,
+                    "backport": false,
+                    "change_log": "Added demo Recombinant schemas.\n",
+                    "hash": "dc23736a667a1aa8aaa9091ce7b6aae39a7cb044"
+                },
+                {
+                    "canada_only": false,
+                    "backport": false,
+                    "change_log": "Added a Schema to datastore field info, validating `type_override`, `label_en`, `label_fr`, `notes_en`, `notes_fr`\n",
+                    "hash": "64eaed2492ca9cbe1dd3efcd495685d07f8953b4"
+                }
+            ]
+        },
+        "ckanext-recombinant": {
+            "Features": [
+                {
+                    "canada_only": false,
+                    "backport": false,
+                    "change_log": "Added `excel_template`, `display_card`, and `preview_snippet` capabilities to the Recombinant schema.\n\n- `excel_template` (default: True) specifies the use of Excel Templates\n- `display_card` shows the records in panels (with paging and searching) instead of the DataTable\n- `preview_snippet` allows for single record preview customization\n",
+                    "hash": "0afa1e50214167005093fe9b35505ba47232911c"
+                },
+                {
+                    "canada_only": false,
+                    "backport": false,
+                    "change_log": "Added special capabilities for a `record_state` field in a Recombinant Resource Schema. The field must define choices with at least `active` and `draft` keys. A database index is assigned to the `record_state` column, which is mainly used to query record count stats during the `recombinant_show` logic action. Added UI to display navigation tabs for the state of records. The record state will display in the `display_card` footer.\n",
+                    "hash": "7fa6d1a275103869e6a889dab1bfd903a6689888"
+                },
+                {
+                    "canada_only": false,
+                    "backport": false,
+                    "change_log": "Added `TypedDicts` and `NamedTuples` for Recombinant schemas and logic action dictionaries for better code typing.\n",
+                    "hash": "a1306e13027f5b0464a9b6fb37714f487980cdb4"
+                },
+                {
+                    "canada_only": false,
+                    "backport": false,
+                    "change_log": "Added support for vertical Excel templates defined with `excel_vertical: true`\n",
+                    "hash": "7a9c7486904f6df079092ddf72a2238cdd8d652d"
+                },
+                {
+                    "canada_only": false,
+                    "backport": false,
+                    "change_log": "Added a `choice_helper` worksheet in Excel templates. This new worksheet contains interactive tables to help users generate comma-separated lists for multi-select fields.\n",
+                    "hash": "9276ca55d92c8dc4ade26cf13a25f9bb40ae9bc9"
+                },
+                {
+                    "canada_only": false,
+                    "backport": false,
+                    "change_log": "Added Record Revisions capabilities. A revision table must end with the resource_name of `__revisions` and define `revision_table: true`. The majority of the revisions logic is handled in YAML anchor elemenents and triggers.\n",
+                    "hash": "d677d508b7aeb8b49d37c13a3b91af59046e34ab"
+                }
+            ],
+            "Bugfixes": [
+                {
+                    "canada_only": false,
+                    "backport": false,
+                    "change_log": "Fixed an issue with Decimal numbers not rendering in the Recombinant DataTables.\n",
+                    "hash": "8ed43b7ff3298a0e800a8d29e10b965ba6e73a31"
+                },
+                {
+                    "canada_only": false,
+                    "backport": false,
+                    "change_log": "Fixed an issue with `excel_full_text_choices` fields not having their Full Text representation outputted when exporting the records to Excel.\n",
+                    "hash": "7b820456c419984219a5991ed217542dd0f81228"
+                }
+            ],
+            "Changes": [
+                {
+                    "canada_only": false,
+                    "backport": false,
+                    "change_log": "Refactored related code from the `ckanext-canada` plugin into the `ckanext-recombinant` plugin.\n",
+                    "hash": "273520b6f9d0d9e2d2627f7ef2c91d2d9369c6a0"
+                }
+            ]
+        }
+    },
+    "django": {},
+    "drupal": {
+        "opengov": {
+            "Changes": [
+                {
+                    "canada_only": false,
+                    "backport": false,
+                    "change_log": "Upgrade drupal core from `11.4.11` to `11.4.14`\n",
+                    "hash": "d26bb7f79152a684f94cba650fdbda77fbd18337"
+                },
+                {
+                    "canada_only": false,
+                    "backport": false,
+                    "change_log": "Upgrade drupal webform contributed module from `6.3.1` to `6.3.2`.\n\nAs per IT-Sec:\n\n- Remove nested composer.lock files from drupal core and vendor folders.\n- Remove installed.json from dupal tests.\n",
+                    "hash": "6691cab0b1cffeed66e3aada0deee777514267ed"
+                }
+            ],
+            "Features": [
+                {
+                    "canada_only": false,
+                    "backport": false,
+                    "change_log": "Added `composer audit` pipeline workflow to detect security vulnerabilities and send Slack alert.\n",
+                    "hash": "357242305c1619d1a11b366289fe5dfe5792a629"
+                }
+            ]
+        }
+    }
+}
