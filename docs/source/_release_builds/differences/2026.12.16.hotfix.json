@@ -1,0 +1,48 @@
+{
+    "ckan": {
+        "ckan": {
+            "uri": "https://github.com/open-data/ckan",
+            "prev": "6953eb9d55f68daa3dcf7d2cd93e86b708422afd",
+            "head": "2f726ea7a232d3ec4fbe982ff39ce963b8011f4a"
+        },
+        "ckanext-canada": {
+            "uri": "https://github.com/open-data/ckanext-canada",
+            "prev": "75c60a67d4b70771984eb3fa853f7e2509ff1abe",
+            "head": "7b2ae2a2d96cb0049926e08bedaaec5e6843a7ac"
+        },
+        "ckanext-gcnotify": {
+            "uri": "https://github.com/open-data/ckanext-gcnotify",
+            "prev": "3f330e1a6d3542be4369c0c5b660fec8d42b7abb",
+            "head": "478d75041e81fbaff1cfc21fa504d78ca64be454"
+        },
+        "ckanext-openapiview": {
+            "uri": "https://github.com/open-data/ckanext-openapiview",
+            "prev": "1868db7cf8b2417e5ee8e949d82649d0c4c0e789",
+            "head": "6ddf1d726e468942091caa8ccc18883a1e757a05"
+        },
+        "ckanext-power-bi": {
+            "uri": "https://github.com/open-data/ckanext-power-bi",
+            "prev": "447122ad1c21f5e940223919310942890f459f6d",
+            "head": "3541d283d4d2463b15a2a605e99c0f1f345746f2"
+        },
+        "frictionless-py": {
+            "uri": "https://github.com/open-data/frictionless-py",
+            "prev": "88439df94efe67a2fd11e233af35f703bda4dd24",
+            "head": "300156cac5a03c1168becdd5289c23dbfd0e979c"
+        }
+    },
+    "django": {
+        "oc_search": {
+            "uri": "https://github.com/open-data/oc_search",
+            "prev": "dde397ff744f8d35da666c7e4770caa1643e43a9",
+            "head": "db0dbc138bf7207567b778c7cb10250e39a45853"
+        }
+    },
+    "drupal": {
+        "opengov": {
+            "uri": "https://github.com/open-data/opengov",
+            "prev": "03e74fcc383c54fb1f2a351a0025018e3f9245a1",
+            "head": "ccf0a87cb807309b7f86e0e6ecc0f6facb46b935"
+        }
+    }
+}
