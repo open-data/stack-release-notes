@@ -1,0 +1,74 @@
+{
+    "ckan": {
+        "ckanext-gcnotify": {
+            "Changes": [
+                {
+                    "canada_only": false,
+                    "backport": false,
+                    "change_log": "Github workflow for `pyright` now uses Python version: `3.12.12`, PIP version: `26.3.1`, and Setuptools version: `81.0.0`\n",
+                    "hash": "e2fe2e237c082c96712bc303656b0425b57ad7af"
+                }
+            ],
+            "Releases": [
+                {
+                    "canada_only": false,
+                    "backport": false,
+                    "change_log": "Released Python 3.12 compatible code.\n",
+                    "hash": "f5fc9a4cadedc2ca1a7c4a3c9151cb21c985091a"
+                }
+            ]
+        },
+        "ckanext-openapiview": {
+            "Changes": [
+                {
+                    "canada_only": false,
+                    "backport": false,
+                    "change_log": "Github workflow for `pyright` now uses Python version: `3.12.12`, PIP version: `26.3.1`, and Setuptools version: `81.0.0`\n",
+                    "hash": "e2fe2e237c082c96712bc303656b0425b57ad7af"
+                }
+            ]
+        },
+        "ckanext-power-bi": {
+            "Changes": [
+                {
+                    "canada_only": false,
+                    "backport": false,
+                    "change_log": "Github workflow for `pyright` now uses Python version: `3.12.12`, PIP version: `26.3.1`, and Setuptools version: `81.0.0`\n",
+                    "hash": "e2fe2e237c082c96712bc303656b0425b57ad7af"
+                }
+            ],
+            "Releases": [
+                {
+                    "canada_only": false,
+                    "backport": false,
+                    "change_log": "Released Python 3.12 compatible code.\n",
+                    "hash": "f5fc9a4cadedc2ca1a7c4a3c9151cb21c985091a"
+                }
+            ]
+        }
+    },
+    "django": {
+        "oc_search": {
+            "Changes": [
+                {
+                    "canada_only": false,
+                    "backport": false,
+                    "change_log": "Upgrade django from `5.2.17` to `5.2.20` to apply security patches.\n",
+                    "hash": "f33c69d0d5a49594e64c35dbbbd844db64c842c2"
+                }
+            ]
+        }
+    },
+    "drupal": {
+        "opengov": {
+            "Changes": [
+                {
+                    "canada_only": false,
+                    "backport": false,
+                    "change_log": "Update symfony https://symfony.com/blog/category/security-advisories\n",
+                    "hash": "90af43ecd5ebefc87c484e06edf45c0ec17c3999"
+                }
+            ]
+        }
+    }
+}
