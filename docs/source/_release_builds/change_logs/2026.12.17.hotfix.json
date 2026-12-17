@@ -1,0 +1,16 @@
+{
+    "ckan": {},
+    "django": {},
+    "drupal": {
+        "opengov": {
+            "Changes": [
+                {
+                    "canada_only": false,
+                    "backport": false,
+                    "change_log": "Upgrade drupal/core from 11.4.14 to 11.4.15 to apply security patches.\n",
+                    "hash": "44394591964af5f87422839bd12bf08e0f73bc6a"
+                }
+            ]
+        }
+    }
+}

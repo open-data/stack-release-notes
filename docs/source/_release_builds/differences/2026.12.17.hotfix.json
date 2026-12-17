@@ -1,0 +1,22 @@
+{
+    "ckan": {
+        "ckanext-canada": {
+            "uri": "https://github.com/open-data/ckanext-canada",
+            "prev": "7b2ae2a2d96cb0049926e08bedaaec5e6843a7ac",
+            "head": "c0730275bb4f74e46f5858885932c7d76c65e05c"
+        }
+    },
+    "django": {},
+    "drupal": {
+        "opengov": {
+            "uri": "https://github.com/open-data/opengov",
+            "prev": "ccf0a87cb807309b7f86e0e6ecc0f6facb46b935",
+            "head": "c27e5530feeb72b890642f351352983b288696cf"
+        },
+        "og": {
+            "uri": "https://github.com/open-data/og",
+            "prev": "bd205be603ebb414e6c3c3b77587f28ea600d962",
+            "head": "752ad4fa76c2f44c81356a2151bb5b7b87742adc"
+        }
+    }
+}
